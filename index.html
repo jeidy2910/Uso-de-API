@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Invincible Series</title>
+    <meta name="description" content="Busca series y consulta su información usando la API de OMDb.">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+
+    <link rel="icon" href="icons/icon-192.png" type="image/png">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+
+    <meta name="theme-color" content="#0d47a1">
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Invincible">
+
+    <meta name="mobile-web-app-capable" content="yes">
+</head>
+
+<body>
+
+    <h1>Series Invincible</h1>
+
+    <div class="search-area">
+        <input type="text" id="searchInput" placeholder="Escribe el nombre de una serie..." value="Invincible">
+        <button id="searchBtn">Buscar</button>
+    </div>
+    <button id="btnInstall" style="display: none; position: fixed; bottom: 20px; right: 20px; padding: 12px 24px; background: #00e5ff; color: #0f172a; border: none; border-radius: 50px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 15px rgba(0,229,255,0.4); z-index: 999;">
+    📲 Instalar App
+</button>
+    <div id="resultado"></div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
